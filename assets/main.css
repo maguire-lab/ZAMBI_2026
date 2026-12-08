@@ -259,7 +259,7 @@ th,td{
 /* Navigation Links (Home, Registration, etc) */
 table.navigation{
     width: 100%;
-    max-width: 800px;
+    max-width: 920px;
     margin: 24px auto 32px auto;
     background: #ffffff;
     border-radius: 50px;
@@ -504,6 +504,56 @@ footer{
     padding: 32px;
     margin: 32px 0;
     box-shadow: 0 2px 16px var(--shadow-light);
+}
+
+/* Photo Gallery: justified rows of three, --ratio is each photo's width/height */
+.photo-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0 12px 0;
+}
+.photo-gallery a {
+    flex: var(--ratio) 1 calc(var(--ratio) * 20%);
+}
+.photo-gallery img,
+.winner-grid img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+.photo-gallery a:hover img,
+.winner-grid a:hover img {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.3);
+}
+.photo-credit {
+    font-style: italic;
+}
+
+/* Prize Winners */
+.winner-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 24px;
+    margin: 32px 0 16px 0;
+}
+.winner-grid figure {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 2px 12px var(--shadow-light);
+}
+.winner-grid figcaption {
+    padding: 12px 8px 4px 8px;
+    line-height: 1.5em;
+}
+.winner-grid h4 {
+    margin: 0 0 4px 0;
+}
+.winner-name {
+    color: var(--navy);
+    font-weight: 500;
 }
 
 /* Partner Logos */
